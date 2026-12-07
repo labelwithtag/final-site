@@ -1,16 +1,16 @@
 body {
-  background-color: hsl(190, 100%, 95%);
+  background-color: lab(96.54% 0.01 -0.01);
   font-family: Arial, sans-serif;
   color: #222222;
 }
 
 h1 {
-  color: hsl(320, 90%, 48%);
+  color: hwb(320 59% 9%);
   text-align: center;
 }
 
 h2 {
-  color: hsl(287, 66%, 61%);
+  color: hwb(287 62% 6%);
 }
 
 .nav {
@@ -19,7 +19,7 @@ h2 {
 }
 
 .nav a {
-  color: white;
+  color: hsl(0, 16%, 60%);
 }
 
 .intro, .teams {
