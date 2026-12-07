@@ -1,0 +1,76 @@
+/* Full Court: basketball tweaks on top of the Start Bootstrap Agency theme */
+:root {
+  --hoops-orange: #f26b1d;
+  --hoops-dark: #111418;
+  --hoops-court: #c98b4f;
+}
+
+h1, h2, h3, h4, .navbar-brand, .masthead-heading, .stat-num, .legend-pts {
+  font-family: "Anton", "Montserrat", sans-serif;
+  letter-spacing: 0.02em;
+}
+
+/* Navbar */
+#mainNav .navbar-brand { display: flex; align-items: center; gap: 0.5rem; font-size: 1.6rem; }
+.brand-ball { width: 32px; height: 32px; }
+#mainNav { background-color: rgba(17, 20, 24, 0.92); }
+
+/* Masthead: court-line pattern instead of the theme's photo */
+header.masthead.hoops-masthead {
+  text-align: left;
+  background-color: var(--hoops-dark);
+  background-image:
+    radial-gradient(circle at 85% 60%, rgba(242, 107, 29, 0.35) 0, rgba(242, 107, 29, 0) 45%),
+    radial-gradient(circle at 85% 60%, transparent 0 180px, rgba(255,255,255,0.12) 181px 184px, transparent 185px),
+    radial-gradient(circle at 85% 60%, transparent 0 60px, rgba(255,255,255,0.12) 61px 64px, transparent 65px),
+    url("../assets/basketball.svg");
+  background-repeat: no-repeat;
+  background-size: auto, auto, auto, 260px;
+  background-position: center, center, center, 88% 70%;
+  padding-top: 11rem;
+  padding-bottom: 8rem;
+}
+header.masthead .masthead-heading { font-size: clamp(3rem, 8vw, 6rem); line-height: 1; margin-bottom: 1.5rem; }
+header.masthead .masthead-subheading { font-style: normal; text-transform: uppercase; letter-spacing: 0.2em; font-size: 1rem; color: var(--hoops-orange); }
+.hl { color: var(--hoops-orange); }
+.hero-lead { max-width: 560px; font-size: 1.2rem; margin-bottom: 2rem; color: #d7dbe0; }
+@media (max-width: 767px) {
+  header.masthead.hoops-masthead { background-size: auto, auto, auto, 120px; background-position: center, center, center, 95% 92%; }
+}
+
+/* Stat strip */
+.stat-strip { background: var(--hoops-orange); color: #fff; padding: 2.5rem 0; }
+.stat-num { font-size: 3rem; line-height: 1; }
+.stat-label { text-transform: uppercase; font-weight: 700; letter-spacing: 0.08em; font-size: 0.85rem; }
+
+/* Legend cards */
+.legend-card {
+  position: relative;
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem 1.5rem 1.5rem;
+  height: 100%;
+  border-top: 6px solid var(--hoops-orange);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: transform 0.15s ease;
+}
+.legend-card:hover { transform: translateY(-4px); }
+.legend-rank {
+  position: absolute; top: 1rem; right: 1.25rem;
+  font-family: "Anton", sans-serif; font-size: 2.5rem; color: rgba(242,107,29,0.25);
+}
+.legend-pts { color: var(--hoops-orange); font-size: 1.5rem; margin-bottom: 0.5rem; }
+
+/* Explore section */
+.explore { background: var(--hoops-dark); color: #fff; }
+.explore .section-subheading { color: #aab2bb; }
+.explore-card {
+  display: block; height: 100%;
+  padding: 2rem; border-radius: 12px;
+  border: 2px solid rgba(255,255,255,0.15);
+  color: #fff; text-decoration: none;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.explore-card:hover { border-color: var(--hoops-orange); background: rgba(242,107,29,0.08); color: #fff; }
+.explore-card i { color: var(--hoops-orange); }
+.explore-card p { color: #c5ccd3; margin-bottom: 0; }
