@@ -1,0 +1,30 @@
+body {
+  background-color: hsl(190, 100%, 95%);
+  font-family: Arial, sans-serif;
+  color: #222222;
+}
+
+h1 {
+  color: hsl(320, 90%, 48%);
+  text-align: center;
+}
+
+h2 {
+  color: hsl(287, 66%, 61%);
+}
+
+.nav {
+  background-color: hsl(301, 84%, 90%);
+  padding: 10px;
+}
+
+.nav a {
+  color: white;
+}
+
+.intro, .teams {
+  background-color: white;
+  padding: 15px;
+  margin: 15px;
+  border-radius: 10px;
+}
